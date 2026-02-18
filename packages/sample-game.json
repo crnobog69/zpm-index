@@ -1,0 +1,19 @@
+{
+  "schema_version": "zpm-package-v1",
+  "name": "sample-game",
+  "type": "game",
+  "asset_type": "zip",
+  "recommended_target": "~/Downloads",
+  "latest": "v0.1.0",
+  "versions": {
+    "v0.1.0": {
+      "assets": [
+        {
+          "url": "https://github.com/example/games/releases/download/v0.1.0/sample-game.zip",
+          "sha256": "REPLACE_WITH_REAL_SHA256",
+          "asset_type": "zip"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": "zpm-index-v1",
+  "packages": [
+    {
+      "name": "rem",
+      "path": "packages/rem.json"
+    },
+    {
+      "name": "gitcrn",
+      "path": "packages/gitcrn.json"
+    },
+    {
+      "name": "sample-game",
+      "path": "packages/sample-game.json"
+    }
+  ]
+}

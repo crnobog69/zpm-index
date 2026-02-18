@@ -1,0 +1,74 @@
+{
+  "schema_version": "zpm-package-v1",
+  "name": "gitcrn",
+  "type": "core",
+  "description": "Приватни CLI алат за Gitea сервер gitcrn.",
+  "asset_type": "binary",
+  "latest": "v0.7.0",
+  "versions": {
+    "v0.3.0": {
+      "assets": [
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "url": "https://github.com/crnobog69/gitcrn-cli-bin/releases/download/v0.3.0/gitcrn-linux-amd64",
+          "sha256": "98760abc3b701b0f183a6d310bb75840d92f9eee829b5aa9524e3b377c16b6e6",
+          "asset_type": "binary"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "url": "https://github.com/crnobog69/gitcrn-cli-bin/releases/download/v0.3.0/gitcrn-linux-arm64",
+          "sha256": "14ee446852da03fbad5e0ccd8d17066a50d20fb84c0e841b261f82892fcf262e",
+          "asset_type": "binary"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "url": "https://github.com/crnobog69/gitcrn-cli-bin/releases/download/v0.3.0/gitcrn-windows-amd64.exe",
+          "sha256": "97ad335f075b30c261e2f05ab3acc450e529d74bd33f48bd5c37a98ccef224fd",
+          "asset_type": "binary"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "url": "https://github.com/crnobog69/gitcrn-cli-bin/releases/download/v0.3.0/gitcrn-windows-arm64.exe",
+          "sha256": "b974e98e8f677dedc9b9700fcd2a6bb956cb56cd6309f7eb1d15e5df1f315a38",
+          "asset_type": "binary"
+        }
+      ]
+    },
+    "v0.7.0": {
+      "assets": [
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "url": "https://github.com/crnobog69/gitcrn-cli-bin/releases/download/v0.7.0/gitcrn-linux-amd64",
+          "sha256": "98760abc3b701b0f183a6d310bb75840d92f9eee829b5aa9524e3b377c16b6e6",
+          "asset_type": "binary"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "url": "https://github.com/crnobog69/gitcrn-cli-bin/releases/download/v0.7.0/gitcrn-linux-arm64",
+          "sha256": "14ee446852da03fbad5e0ccd8d17066a50d20fb84c0e841b261f82892fcf262e",
+          "asset_type": "binary"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "url": "https://github.com/crnobog69/gitcrn-cli-bin/releases/download/v0.7.0/gitcrn-windows-amd64.exe",
+          "sha256": "97ad335f075b30c261e2f05ab3acc450e529d74bd33f48bd5c37a98ccef224fd",
+          "asset_type": "binary"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "url": "https://github.com/crnobog69/gitcrn-cli-bin/releases/download/v0.7.0/gitcrn-windows-arm64.exe",
+          "sha256": "b974e98e8f677dedc9b9700fcd2a6bb956cb56cd6309f7eb1d15e5df1f315a38",
+          "asset_type": "binary"
+        }
+      ]
+    }
+  }
+}
