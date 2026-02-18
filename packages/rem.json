@@ -4,7 +4,7 @@
   "type": "core",
   "description": "Rem - build tool",
   "asset_type": "binary",
-  "latest": "v0.3.0",
+  "latest": "v0.4.0",
   "versions": {
     "v0.3.0": {
       "assets": [
@@ -34,6 +34,38 @@
           "arch": "arm64",
           "url": "https://github.com/crnobog69/rem/releases/download/v0.3.0/rem-windows-arm64.exe",
           "sha256": "5b64f60a8ecd4ff88467dc77b6a850fa1e91788f09339507e7b5c1dc6b80c943",
+          "asset_type": "binary"
+        }
+      ]
+    },
+    "v0.4.0": {
+      "assets": [
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "url": "https://github.com/crnobog69/rem/releases/download/v0.4.0/rem-linux-amd64",
+          "sha256": "2d33e98c729df9976f2cedd93532c7b194386d2e23e40a6fbaa34869e7c8a5f0",
+          "asset_type": "binary"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "url": "https://github.com/crnobog69/rem/releases/download/v0.4.0/rem-linux-arm64",
+          "sha256": "f6099fba275a6669b71d36ec1409a4a804d1cb123c027a3f3dd18c7259cb7b92",
+          "asset_type": "binary"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "url": "https://github.com/crnobog69/rem/releases/download/v0.4.0/rem-windows-amd64.exe",
+          "sha256": "04287e9522f3c29904faf083a590535aca7f04c853d1419cb32303f8b4d9483d",
+          "asset_type": "binary"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "url": "https://github.com/crnobog69/rem/releases/download/v0.4.0/rem-windows-arm64.exe",
+          "sha256": "217f8eb2601eedc921cb9f39519143a3c39fcc81c131337e18e9fc8a3dd2ce10",
           "asset_type": "binary"
         }
       ]
